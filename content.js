@@ -74,16 +74,55 @@ const COLLECTIONS = [
 // TO ADD A NEW PIECE: put the image in /images, copy any line below,
 // and change the title, collection, image and other details.
 const ARTWORKS = [
-  { title: "Untitled",       collection: "collage",     medium: "Collage on paper", year: null, size: null, image: "images/collage-04.webp", price: null, status: "available" },
-  { title: "High Priestess", collection: "collage",     medium: "Collage on paper", year: null, size: null, image: "images/collage-02.webp", price: null, status: "available" }, // [working title from the text in the piece: confirm]
-  { title: "Untitled",       collection: "collage",     medium: "Collage on paper", year: null, size: null, image: "images/collage-01.webp", price: null, status: "available" },
-  { title: "Untitled",       collection: "collage",     medium: "Collage on paper", year: null, size: null, image: "images/collage-03.webp", price: null, status: "available" },
-  { title: "Untitled",       collection: "drawings",    medium: "Ink on paper",     year: null, size: null, image: "images/drawing-03.webp", price: null, status: "available" },
-  { title: "Untitled",       collection: "drawings",    medium: "Ink on paper",     year: null, size: null, image: "images/drawing-01.webp", price: null, status: "available" },
-  { title: "Untitled",       collection: "drawings",    medium: "Ink on paper",     year: null, size: null, image: "images/drawing-02.webp", price: null, status: "available" },
-  { title: "Untitled",       collection: "photography", medium: "Photograph",       year: null, size: null, image: "images/photo-02.webp",   price: null, status: "available" },
-  { title: "Untitled",       collection: "photography", medium: "Photograph",       year: null, size: null, image: "images/photo-01.webp",   price: null, status: "available" },
-  { title: "Untitled",       collection: "photography", medium: "Photograph",       year: null, size: null, image: "images/photo-03.webp",   price: null, status: "available" },
+  // Collage
+  { title: "Untitled",       collection: "collage",     medium: "Collage on paper",  year: null, size: null, image: "images/collage-04.webp", price: null, status: "available" },
+  { title: "High Priestess", collection: "collage",     medium: "Collage on paper",  year: null, size: null, image: "images/collage-02.webp", price: null, status: "available" }, // [working title from the text in the piece: confirm]
+  { title: "Untitled",       collection: "collage",     medium: "Collage on paper",  year: null, size: null, image: "images/collage-01.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "collage",     medium: "Collage on paper",  year: null, size: null, image: "images/collage-03.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "collage",     medium: "Collage on paper",  year: null, size: null, image: "images/collage-05.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "collage",     medium: "Collage on paper",  year: null, size: null, image: "images/collage-06.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "collage",     medium: "Collage",           year: null, size: null, image: "images/collage-07.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "collage",     medium: "Collage",           year: null, size: null, image: "images/collage-08.webp", price: null, status: "available" },
+
+  // Drawings
+  { title: "Untitled",       collection: "drawings",    medium: "Ink on paper",      year: null, size: null, image: "images/drawing-03.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "drawings",    medium: "Ink on paper",      year: null, size: null, image: "images/drawing-01.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "drawings",    medium: "Ink on paper",      year: null, size: null, image: "images/drawing-02.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "drawings",    medium: "Charcoal on paper", year: null, size: null, image: "images/drawing-04.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "drawings",    medium: "Charcoal on paper", year: null, size: null, image: "images/drawing-05.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "drawings",    medium: "Ink on paper",      year: null, size: null, image: "images/drawing-06.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "drawings",    medium: "Ink on paper",      year: null, size: null, image: "images/drawing-07.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "drawings",    medium: "Charcoal on paper", year: null, size: null, image: "images/drawing-08.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "drawings",    medium: "Ink on paper",      year: null, size: null, image: "images/drawing-09.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "drawings",    medium: "Ink on paper",      year: null, size: null, image: "images/drawing-10.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "drawings",    medium: "Ink on paper",      year: null, size: null, image: "images/drawing-11.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "drawings",    medium: "Graphite on paper", year: null, size: null, image: "images/drawing-12.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "drawings",    medium: "Graphite on paper", year: null, size: null, image: "images/drawing-13.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "drawings",    medium: "Graphite on paper", year: null, size: null, image: "images/drawing-14.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "drawings",    medium: "Graphite on paper", year: null, size: null, image: "images/drawing-15.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "drawings",    medium: "Graphite on paper", year: null, size: null, image: "images/drawing-16.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "drawings",    medium: "Graphite on paper", year: null, size: null, image: "images/drawing-17.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "drawings",    medium: "Graphite on paper", year: null, size: null, image: "images/drawing-18.webp", price: null, status: "available" },
+  { title: "Untitled",       collection: "drawings",    medium: "Graphite on paper", year: null, size: null, image: "images/drawing-19.webp", price: null, status: "available" },
+
+  // Photography
+  { title: "Untitled",       collection: "photography", medium: "Photograph",        year: null, size: null, image: "images/photo-02.webp",   price: null, status: "available" },
+  { title: "Untitled",       collection: "photography", medium: "Photograph",        year: null, size: null, image: "images/photo-01.webp",   price: null, status: "available" },
+  { title: "Untitled",       collection: "photography", medium: "Photograph",        year: null, size: null, image: "images/photo-03.webp",   price: null, status: "available" },
+  { title: "Untitled",       collection: "photography", medium: "Photograph",        year: null, size: null, image: "images/photo-04.webp",   price: null, status: "available" },
+  { title: "Untitled",       collection: "photography", medium: "Photograph",        year: null, size: null, image: "images/photo-05.webp",   price: null, status: "available" },
+  { title: "Untitled",       collection: "photography", medium: "Photograph",        year: null, size: null, image: "images/photo-06.webp",   price: null, status: "available" },
+  { title: "Untitled",       collection: "photography", medium: "Photograph",        year: null, size: null, image: "images/photo-07.webp",   price: null, status: "available" },
+  { title: "Untitled",       collection: "photography", medium: "Photograph",        year: null, size: null, image: "images/photo-08.webp",   price: null, status: "available" },
+  { title: "Untitled",       collection: "photography", medium: "Photograph",        year: null, size: null, image: "images/photo-09.webp",   price: null, status: "available" },
+  { title: "Untitled",       collection: "photography", medium: "Photograph",        year: null, size: null, image: "images/photo-10.webp",   price: null, status: "available" },
+  { title: "Untitled",       collection: "photography", medium: "Photograph",        year: null, size: null, image: "images/photo-11.webp",   price: null, status: "available" },
+  { title: "Untitled",       collection: "photography", medium: "Photograph",        year: null, size: null, image: "images/photo-12.webp",   price: null, status: "available" },
+  { title: "Untitled",       collection: "photography", medium: "Photograph",        year: null, size: null, image: "images/photo-13.webp",   price: null, status: "available" },
+  { title: "Untitled",       collection: "photography", medium: "Photograph",        year: null, size: null, image: "images/photo-14.webp",   price: null, status: "available" },
+  { title: "Untitled",       collection: "photography", medium: "Photograph",        year: null, size: null, image: "images/photo-15.webp",   price: null, status: "available" },
+  { title: "Untitled",       collection: "photography", medium: "Photograph",        year: null, size: null, image: "images/photo-16.webp",   price: null, status: "available" },
+  { title: "Untitled",       collection: "photography", medium: "Photograph",        year: null, size: null, image: "images/photo-17.webp",   price: null, status: "available" },
 ];
 
 const CURRENCY = "USD";

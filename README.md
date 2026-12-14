@@ -10,7 +10,7 @@ Edit **content.js**. You don't need to change any other file.
 - Put images in `images/` (JPG or WebP, about 1600–2000px on the long side) and point `image:` at them. Delete the placeholder SVGs when you're done.
 
 ## Adding new work
-1. Save the image in `images/`, named after its collection (for example `collage-05.jpg`). Aim for about 2000px on the long side; very large camera files slow the site down.
+1. Save the image in `images/`, named after its collection (for example `collage-09.jpg`). Aim for about 2000px on the long side; very large camera files slow the site down.
 2. In `content.js`, copy an existing line in `ARTWORKS` and change the title, `collection`, `image` and anything else you know.
 3. The order in `ARTWORKS` is the order on the site. Put new work at the top of its collection to show it first.
 4. For a new series, add an entry to `COLLECTIONS`. It gets its own page and a card on the home page automatically.
