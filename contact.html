@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Artist Name</title>
+<meta name="description" content="Contact the artist about commissions and purchases.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="contact">
+<div id="header"></div>
+<main class="wrap">
+<section class="intro">
+  <h1>Contact &amp; commissions</h1>
+  <p>For purchases, commissions, exhibitions or collaborations, send a message and I'll reply within a few days.</p>
+</section>
+<section class="contact">
+  <dl>
+    <dt>Email</dt><dd><a id="email-link" href="#"></a></dd>
+    <dt>Instagram</dt><dd><a id="ig-link" href="#" target="_blank" rel="noopener"></a></dd>
+    <dt>Studio</dt><dd data-site="location"></dd>
+  </dl>
+  <!-- To receive messages without opening an email app, create a free form at formspree.io
+       and add action="https://formspree.io/f/YOUR_ID" method="POST" to this form tag. -->
+  <form id="contact-form">
+    <label>Name<input name="name" required autocomplete="name"></label>
+    <label>Email<input name="email" type="email" required autocomplete="email"></label>
+    <label>Topic
+      <select name="topic">
+        <option>General inquiry</option>
+        <option>Purchase an artwork</option>
+        <option>Commission</option>
+        <option>Exhibition / press</option>
+      </select>
+    </label>
+    <label>Message<textarea name="message" required></textarea></label>
+    <div><button class="btn solid" type="submit">Send message</button></div>
+  </form>
+</section>
+</main>
+<div id="footer"></div>
+<script src="content.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
