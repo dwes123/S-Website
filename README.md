@@ -4,13 +4,13 @@ A static site: Work (a list of collections, each with its own page), About, Shop
 
 ## Updating content
 Edit **content.js**. You don't need to change any other file.
-- `SITE`: name, tagline, email, Instagram handle, bio, statement, portrait.
+- `SITE`: name, `headerSketch` (small sketch beside the name in the header; leave `""` to hide), tagline, location (leave `""` to hide on Contact), email, Instagram handle, `shopNote`, bio, statement, `portrait` (About page) and `contactImage` (Contact page; leave `""` to hide).
 - `COLLECTIONS`: one entry per collection: an `id` (short, no spaces), title, years, description and an optional cover image. They appear on the home page in this order. To add a collection, copy an entry and change it.
 - `ARTWORKS`: one line per piece. Set `collection:` to the id of the collection it belongs to. Set `price: null` for "Price on request". `status` is `available`, `sold` or `commission`.
-- Put images in `images/` (JPG or WebP, about 1600–2000px on the long side) and point `image:` at them. Delete the placeholder SVGs when you're done.
+- Put images in `images/` (JPG or WebP, about 1600–2000px on the long side) and point `image:` at them.
 
 ## Adding new work
-1. Save the image in `images/`, named after its collection (for example `collage-09.jpg`). Aim for about 2000px on the long side; very large camera files slow the site down.
+1. Save the image in `images/`, named after its collection (for example `collage-17.jpg`). Aim for about 2000px on the long side; very large camera files slow the site down.
 2. In `content.js`, copy an existing line in `ARTWORKS` and change the title, `collection`, `image` and anything else you know.
 3. The order in `ARTWORKS` is the order on the site. Put new work at the top of its collection to show it first.
 4. For a new series, add an entry to `COLLECTIONS`. It gets its own page and a card on the home page automatically.

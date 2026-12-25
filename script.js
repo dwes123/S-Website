@@ -9,8 +9,9 @@
   const saleInfo = (a) => a.status === "available" ? (a.price ? money(a.price) : "Price on request") : statusLabel[a.status] || "";
   const reduceMotion = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  // Fade items in as they scroll into view
-  const io = "IntersectionObserver" in window
+  // Fade items in as they scroll into view (show immediately inside embedded preview iframes)
+  let inFrame = false; try { inFrame = window.self !== window.top; } catch (_) { inFrame = true; }
+  const io = !inFrame && "IntersectionObserver" in window
     ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -6% 0px" })
     : null;
   const reveal = (sel) => document.querySelectorAll(sel).forEach((el, i) => {
@@ -20,9 +21,10 @@
 
   // Header
   const links = [["index.html", "Work", "work"], ["about.html", "About", "about"], ["shop.html", "Shop", "shop"], ["contact.html", "Contact", "contact"]];
+  const sketch = SITE.headerSketch ? `<img class="brand-sketch" src="${esc(SITE.headerSketch)}" alt="">` : "";
   document.getElementById("header").innerHTML = `
     <header class="site-header"><div class="wrap">
-      <a class="brand" href="index.html">${esc(SITE.artistName)}</a>
+      <a class="brand" href="index.html"><span>${esc(SITE.artistName)}</span>${sketch}</a>
       <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span></button>
       <ul class="nav" id="nav">${links.map(([h, t, p]) => `<li><a href="${h}"${p === page || (p === "work" && page === "collection") ? ' aria-current="page"' : ""}>${t}</a></li>`).join("")}</ul>
     </div></header>`;
@@ -195,6 +197,10 @@
   if (page === "contact") {
     const em = document.getElementById("email-link"); em.href = "mailto:" + SITE.email; em.textContent = SITE.email;
     const ig = document.getElementById("ig-link"); ig.href = igUrl; ig.textContent = "@" + SITE.instagram;
+    const locDd = document.querySelector('[data-site="location"]');
+    if (locDd && !SITE.location) { if (locDd.previousElementSibling) locDd.previousElementSibling.remove(); locDd.remove(); }
+    const cp = document.getElementById("contact-photo");
+    if (cp) { if (SITE.contactImage) { cp.src = SITE.contactImage; cp.alt = SITE.artistName + " looking at his work in a gallery"; } else cp.remove(); }
     const subj = new URLSearchParams(location.search).get("subject");
     const form = document.getElementById("contact-form");
     if (subj) {
